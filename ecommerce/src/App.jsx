@@ -1,0 +1,8 @@
+import {BrowserRouter, Routes, Route } from"react-router-dom"
+import Login from "/pages/Login"
+import SignUp from"/pages/SignUp"
+import AdminDashboard from"/pages/AdminDashboard"
+import CustomerDashboard from"/pages/CustomerDashboard"
+import AddProduct from "/pages/AddProduct"
+import DeleteProduct from"/pages/DeleteProduct"
+import UpdateProduct from " /pages/UpdateProduct"

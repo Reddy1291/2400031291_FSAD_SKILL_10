@@ -1,4 +1,4 @@
-package com.klu.controller;
+package com.kl.controller;
 
 import org.springframework.web.bind.annotation.*;
 
